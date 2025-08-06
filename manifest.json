@@ -1,0 +1,37 @@
+{
+    "name": "Simple PWA",
+    "short_name": "PWA",
+    "start_url": "./index.html",
+    "display": "standalone",
+    "background_color": "#000",
+    "theme_color": "#ee3fd76b",
+    "icons": [
+        {
+            "src": "image/photo1.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "image/photo2.jpg",
+            "sizes": "512x512",
+            "type": "image/jpeg"
+        },
+        {
+            "src": "image/joker.webp",
+            "sizes": "640x480",
+            "type": "image/webp"
+        }
+    ],
+    "screenshots": [
+        {
+            "src": "image/screenshot1.png",
+            "type": "image/png",
+            "sizes": "640x480"
+        },
+        {
+            "src": "image/screenshot2.png",
+            "type": "image/png",
+            "sizes": "640x480"
+        }
+    ]
+}
